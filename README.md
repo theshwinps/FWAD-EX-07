@@ -84,7 +84,7 @@ ctx.lineWidth = 5;
 ctx.stroke();
 ctx.font = '20px Arial';
 ctx.fillStyle='red';
-ctx.fillText('AAKASH M - (26001770)', 45, 420);
+ctx.fillText('THESHWIN P S - (26005632)', 45, 420);
 ctx.stroke();
 
 ```
